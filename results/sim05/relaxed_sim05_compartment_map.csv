@@ -1,0 +1,128 @@
+dataCompartment,modelCompartment,pool,ratioBatchRef
+"chromatin",n,n,0.00365286230764643
+"prospore membrane",,,0.000693024131190506
+"cell periphery",ce,c,0.0180240284916183
+"cellular bud neck",,,0.00385475552281123
+"membrane raft",,,0.012752483216889
+"nuclear inner membrane",n,n,0.00047518404187094
+"cellular bud tip",,,0.00373076788229014
+"cellular bud",,,0.00217935051375427
+"late endosome",,,0.0006708903317757
+"kinetochore",,,0.000564457631027347
+"peroxisomal membrane",p,c,0.00036823747016376
+"clathrin-coated vesicle",,,5.22743056427061e-05
+"cytoplasmic stress granule",c,c,0.0749888668883168
+"phagophore assembly site",,,0.000545845575042307
+"incipient cellular bud site",,,0.0015947291631103
+"site of polarized growth",,,0.000118198218436329
+"P-body",,,0.00196982866493256
+"cis-Golgi network",g,c,0.000730674228202805
+"mitochondrial ribosome",m,m,0.000147474346795959
+"ascospore wall",,,8.1131215478145e-05
+"nuclear chromosome",n,n,0.000115002875664501
+"condensed nuclear chromosome",n,n,0.000285210052320717
+"mitochondrion",m,m,0.137726425093024
+"mitochondrial inner membrane",m,m,0.0173837477491703
+"mitochondrial intermembrane space",m,m,0.0134320301818286
+"cytosol",c,c,0.309269776307274
+"nucleus",n,n,0.0933773420239956
+"cytoplasm",c,c,0.476086252893784
+"mitochondrial matrix",m,m,0.0297852704451621
+"peroxisome",p,c,0.00283940408292684
+"mitochondrial nucleoid",m,m,0.0140535913007783
+"cell cortex",,,0.00169098318698688
+"mating projection tip",,,0.0133092404813417
+"cytoskeleton",,,0.0235551379251711
+"extracellular region",e,c,0.000986596169643162
+"endoplasmic reticulum membrane",er,er,0.007276704568219
+"nucleolus",n,n,0.0185171956033553
+"cellular bud neck contractile ring",,,0.00222240317772934
+"chromosome, telomeric region",,,0.00308957757548586
+"plasma membrane",ce,c,0.0218758662691472
+"fungal-type vacuole",v,v,0.00636986532460022
+"fungal-type vacuole membrane",v,v,0.000828763999905391
+"endoplasmic reticulum",er,er,0.0157926162463746
+"membrane",,,0.0352728217598385
+"fungal-type cell wall",ce,c,0.0254267478088573
+"side of membrane",,,0.00122518270504548
+"perinuclear region of cytoplasm",n,n,0.00156578776129182
+"mating projection base",,,0.000327396604354894
+"vacuole-mitochondrion membrane contact site",m,m,0.000950532233888711
+"endosome",,,0.00120108181000867
+"trans-Golgi network",g,c,0.000552476221296382
+"Golgi apparatus",g,c,0.00322945291752646
+"mitochondrial outer membrane",m,m,0.00836602355918135
+"perinuclear endoplasmic reticulum",er,er,3.27826904523193e-05
+"cell division site",,,0.00043438216552722
+"cellular bud neck septin collar",,,0.000423059897125959
+"cellular bud neck split septin rings",,,9.77001313406108e-06
+"Golgi membrane",g,c,0.00161811385873815
+"early endosome membrane",,,7.71857864734082e-05
+"mitochondria-associated endoplasmic reticulum membrane contact site",m,m,0.000171797420416606
+"microtubule",,,0.00431019235773338
+"lipid droplet",lp,lp,0.00353981797828477
+"nuclear membrane",n,n,0.00244961009473475
+"nuclear outer membrane-endoplasmic reticulum membrane network",er,er,0.00199277898386432
+"early endosome",,,0.000338720816414052
+"cytosolic ribosome",c,c,0.0322412016019465
+"Golgi cis cisterna",g,c,0.000101558662254306
+"endosome membrane",,,0.00243356240072896
+"late endosome membrane",,,5.42573196371865e-05
+"nuclear periphery",n,n,0.00374453141184964
+"cell wall-bounded periplasmic space",ce,c,0.000221977315862178
+"periplasmic space",,,0.000304215521629728
+"fungal-type vacuole lumen",v,v,0.000442205478871774
+"vacuolar lumen",v,v,0.000200243099726326
+"clathrin-coated pit",,,0.000452730115925076
+"clathrin-coated vesicle membrane",,,0.000115103885973122
+"cytoplasmic vesicle",c,c,0.0035178717434337
+"cytoplasmic vesicle membrane",c,c,0.000446400856674125
+"nuclear envelope",n,n,0.0028356882291621
+"endomembrane system",,,0.000304612713929748
+"cortical endoplasmic reticulum",er,er,0.000831806390726566
+"nucleoplasm",n,n,0.00642501932629735
+"ribosome",,,0.302403906431007
+"chromosome",,,0.0048884293289014
+"autophagosome membrane",,,0.000243871711889345
+"phagophore assembly site membrane",,,0.00169432972736693
+"phagophore",,,1.14047396027408e-05
+"vacuole-isolation membrane contact site",v,v,0.00128081788636821
+"nuclear outer membrane",n,n,0.000161793354360725
+"cellular bud neck septin ring",,,0.000513195617417345
+"COPII-coated ER to Golgi transport vesicle",er,er,0.00100668334854713
+"cytoplasmic microtubule",c,c,3.45502036713078e-05
+"proteasome storage granule",,,0.00450902482668641
+"cell tip",,,6.48317189486187e-05
+"septin ring",,,0.00053194952728197
+"ER to Golgi transport vesicle membrane",er,er,0.000970248997303049
+"COPI-coated vesicle",,,0.000143580313661385
+"condensed chromosome, centromeric region",,,1.03355030125328e-05
+"cellular bud scar",,,0.000315762116885803
+"chromosome, centromeric region",,,0.000214388096511739
+"eisosome",,,0.0136805162498045
+"extrinsic component of mitochondrial inner membrane",m,m,0.000149479342327312
+"vesicle",,,0.00051134080571686
+"mating projection",,,0.000218423547199683
+"nuclear replication fork",n,n,0.000354696607830103
+"euchromatin",n,n,0.000396638824114936
+"transport vesicle",,,0.000459875465334774
+"bounding membrane of organelle",,,0.000484230454872509
+"COPI-coated vesicle membrane",,,0.00108101971662934
+"mitochondrial envelope",m,m,7.64504477742214e-05
+"cellular bud membrane",,,0.000189817187353367
+"endoplasmic reticulum lumen",er,er,0.00142381118303995
+"spore wall",,,0.000100620754400053
+"site of double-strand break",,,2.22224324591111e-05
+"peroxisomal matrix",p,c,0.000670477050074279
+"nucleus-vacuole junction",v,v,0.000305713336446134
+"intracellular organelle lumen",,,0.00395590915297945
+"replication fork",,,0.000156324089939662
+"nuclear lumen",n,n,0.000130055438236659
+"Golgi-associated vesicle",g,c,0.000165982723334475
+"Golgi trans cisterna",g,c,4.92131611415961e-05
+"rDNA heterochromatin",n,n,0.000396987694929493
+"Golgi medial cisterna",g,c,0.000173694556910795
+"endoplasmic reticulum tubular network",er,er,0.000988825547881606
+"mitochondrial crista junction",m,m,0.000103322412479522
+"rough endoplasmic reticulum membrane",er,er,0.00035242856498595
+"mitochondrion_unassigned",m,m,0.0658710114038481

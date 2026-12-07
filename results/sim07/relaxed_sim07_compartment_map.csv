@@ -1,0 +1,128 @@
+dataCompartment,modelCompartment,pool
+"chromatin",n,n
+"prospore membrane",,
+"cell periphery",ce,c
+"cellular bud neck",,
+"membrane raft",,
+"nuclear inner membrane",n,n
+"cellular bud tip",,
+"cellular bud",,
+"late endosome",,
+"kinetochore",,
+"peroxisomal membrane",p,c
+"clathrin-coated vesicle",,
+"cytoplasmic stress granule",c,c
+"phagophore assembly site",,
+"incipient cellular bud site",,
+"site of polarized growth",,
+"P-body",,
+"cis-Golgi network",g,c
+"mitochondrial ribosome",m,m
+"ascospore wall",,
+"nuclear chromosome",n,n
+"condensed nuclear chromosome",n,n
+"mitochondrion",m,m
+"mitochondrial inner membrane",m,m
+"mitochondrial intermembrane space",m,m
+"cytosol",c,c
+"nucleus",n,n
+"cytoplasm",c,c
+"mitochondrial matrix",m,m
+"peroxisome",p,c
+"mitochondrial nucleoid",m,m
+"cell cortex",,
+"mating projection tip",,
+"cytoskeleton",,
+"extracellular region",e,c
+"endoplasmic reticulum membrane",er,er
+"nucleolus",n,n
+"cellular bud neck contractile ring",,
+"chromosome, telomeric region",,
+"plasma membrane",ce,c
+"fungal-type vacuole",v,v
+"fungal-type vacuole membrane",v,v
+"endoplasmic reticulum",er,er
+"membrane",,
+"fungal-type cell wall",ce,c
+"side of membrane",,
+"perinuclear region of cytoplasm",n,n
+"mating projection base",,
+"vacuole-mitochondrion membrane contact site",m,m
+"endosome",,
+"trans-Golgi network",g,c
+"Golgi apparatus",g,c
+"mitochondrial outer membrane",m,m
+"perinuclear endoplasmic reticulum",er,er
+"cell division site",,
+"cellular bud neck septin collar",,
+"cellular bud neck split septin rings",,
+"Golgi membrane",g,c
+"early endosome membrane",,
+"mitochondria-associated endoplasmic reticulum membrane contact site",m,m
+"microtubule",,
+"lipid droplet",lp,lp
+"nuclear membrane",n,n
+"nuclear outer membrane-endoplasmic reticulum membrane network",er,er
+"early endosome",,
+"cytosolic ribosome",c,c
+"Golgi cis cisterna",g,c
+"endosome membrane",,
+"late endosome membrane",,
+"nuclear periphery",n,n
+"cell wall-bounded periplasmic space",ce,c
+"periplasmic space",,
+"fungal-type vacuole lumen",v,v
+"vacuolar lumen",v,v
+"clathrin-coated pit",,
+"clathrin-coated vesicle membrane",,
+"cytoplasmic vesicle",c,c
+"cytoplasmic vesicle membrane",c,c
+"nuclear envelope",n,n
+"endomembrane system",,
+"cortical endoplasmic reticulum",er,er
+"nucleoplasm",n,n
+"ribosome",,
+"chromosome",,
+"autophagosome membrane",,
+"phagophore assembly site membrane",,
+"phagophore",,
+"vacuole-isolation membrane contact site",v,v
+"nuclear outer membrane",n,n
+"cellular bud neck septin ring",,
+"COPII-coated ER to Golgi transport vesicle",er,er
+"cytoplasmic microtubule",c,c
+"proteasome storage granule",,
+"cell tip",,
+"septin ring",,
+"ER to Golgi transport vesicle membrane",er,er
+"COPI-coated vesicle",,
+"condensed chromosome, centromeric region",,
+"cellular bud scar",,
+"chromosome, centromeric region",,
+"eisosome",,
+"extrinsic component of mitochondrial inner membrane",m,m
+"vesicle",,
+"mating projection",,
+"nuclear replication fork",n,n
+"euchromatin",n,n
+"transport vesicle",,
+"bounding membrane of organelle",,
+"COPI-coated vesicle membrane",,
+"mitochondrial envelope",m,m
+"cellular bud membrane",,
+"endoplasmic reticulum lumen",er,er
+"spore wall",,
+"site of double-strand break",,
+"peroxisomal matrix",p,c
+"nucleus-vacuole junction",v,v
+"intracellular organelle lumen",,
+"replication fork",,
+"nuclear lumen",n,n
+"Golgi-associated vesicle",g,c
+"Golgi trans cisterna",g,c
+"rDNA heterochromatin",n,n
+"Golgi medial cisterna",g,c
+"endoplasmic reticulum tubular network",er,er
+"mitochondrial crista junction",m,m
+"rough endoplasmic reticulum membrane",er,er
+"mitochondrion_unassigned",m,m

@@ -1,0 +1,14 @@
+variant,rxn,rxnName,enzymes,oldKcat,newKcat
+"ecYeastGEM",r_0079,"5'-phosphoribosylformyl glycinamidine synthetase",P38972,0.05,0.5
+"ecYeastGEM",r_0109,"acetyl-CoA carboxylase, reaction",P48445;Q00955,1.23,12.3
+"ecYeastGEM",r_0486_EXP_2,"glyceraldehyde-3-phosphate dehydrogenase",P00360,29,290
+"ecYeastGEM",r_0698,"lanosterol synthase",P38604,0.00193666666666667,0.193666666666667
+"ecYeastGEM",r_1166_EXP_11,"glucose transport",P38695,19.2645,192.645
+"ecaYeastGEM, tuned after restructuring",r_0698,"lanosterol synthase",P38604,0.00193666666666667,0.0193666666666667
+"ecaYeastGEM, tuned after restructuring, pool bounds",r_0066,"4-amino-4-deoxychorismate synthase",P37254,0.017,0.17
+"ecaYeastGEM, tuned after restructuring, pool bounds",r_0079,"5'-phosphoribosylformyl glycinamidine synthetase",P38972,0.05,0.5
+"ecaYeastGEM, tuned after restructuring, pool bounds",r_0109,"acetyl-CoA carboxylase, reaction",P48445;Q00955,1.23,12.3
+"ecaYeastGEM, tuned after restructuring, pool bounds",r_0698,"lanosterol synthase",P38604,0.00193666666666667,0.0193666666666667
+"ecaYeastGEM, tuned after restructuring, pool bounds",r_4632_REV_EXP_1,"alcohol acetyltransferase (hexanol) (reversible)",P53296,856.8,8568
+"ecaYeastGEM, tuned before restructuring (extra)",,"",,NaN,NaN
+"ecaYeastGEM, tuned before restructuring (extra), pool bounds",,"",,NaN,NaN

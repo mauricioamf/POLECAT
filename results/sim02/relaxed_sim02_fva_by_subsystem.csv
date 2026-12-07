@@ -1,0 +1,552 @@
+model,condition,subsystem,nCompared,pctReduced,pctIncreased,medianRelChange
+GEM,D0.10,"Alanine, aspartate and glutamate metabolism",18,94.4444444444444,5.55555555555556,-0.266943280360587
+GEM,D0.10,"Alternate carbon metabolism",2,50,50,-0.270255775897318
+GEM,D0.10,"Amino sugar and nucleotide sugar metabolism",7,28.5714285714286,71.4285714285714,287.131391223482
+GEM,D0.10,"Arginine and proline metabolism",20,65,20,-0.270248318640308
+GEM,D0.10,"Arginine biosynthesis",11,63.6363636363636,0,-0.263632234191773
+GEM,D0.10,"Ascospore biosynthesis",2,100,0,-0.246484989165078
+GEM,D0.10,"Beta-alanine metabolism",4,100,0,-0.270249248438993
+GEM,D0.10,"Biosynthesis of unsaturated fatty acids",44,79.5454545454545,11.3636363636364,-0.263632405891622
+GEM,D0.10,"Biotin metabolism",1,0,100,NaN
+GEM,D0.10,"Butanoate metabolism",3,100,0,-0.270249176543891
+GEM,D0.10,"C5-branched dibasic acid metabolism",2,0,100,NaN
+GEM,D0.10,"Carnitine metabolism",3,100,0,-0.26363169917988
+GEM,D0.10,"Cellular response to anaerobic conditions",2,0,0,-5.01492794778426e-06
+GEM,D0.10,"Citrate cycle (TCA cycle)",19,26.3157894736842,21.0526315789474,-1.46163064915798e-05
+GEM,D0.10,"Complex alcohol metabolism",21,95.2380952380952,4.76190476190476,-0.270251835448044
+GEM,D0.10,"Cyclic nucleotide metabolism",3,0,100,NaN
+GEM,D0.10,"Cysteine and methionine metabolism",23,100,0,-0.270249496288177
+GEM,D0.10,"Dipeptidases",12,25,75,-0.263631903246284
+GEM,D0.10,"Exchange reaction",213,66.6666666666667,33.3333333333333,-0.263634585967237
+GEM,D0.10,"Fatty acid biosynthesis",42,23.8095238095238,71.4285714285714,113.095072092892
+GEM,D0.10,"Fatty acid degradation",82,75.609756097561,24.390243902439,-0.227010105523217
+GEM,D0.10,"Fatty acid ester pathway",29,93.1034482758621,6.89655172413793,-0.263632872897825
+GEM,D0.10,"Folate biosynthesis",12,25,75,0.00658465308488476
+GEM,D0.10,"Fructose and mannose metabolism",6,66.6666666666667,33.3333333333333,-0.270250271163279
+GEM,D0.10,"Galactose metabolism",9,0,100,14.9722390463118
+GEM,D0.10,"Glutathione metabolism",13,84.6153846153846,15.3846153846154,-0.270254219797799
+GEM,D0.10,"Glycerolipid metabolism",344,59.8837209302326,40.1162790697674,-0.00545810886702362
+GEM,D0.10,"Glycerophospholipid metabolism",467,47.5374732334047,49.8929336188437,-0.00183239131241643
+GEM,D0.10,"Glycine, serine and threonine metabolism",24,95.8333333333333,0,-0.263631232493099
+GEM,D0.10,"Glycolysis / gluconeogenesis",26,34.6153846153846,7.69230769230769,-1.82958044520359e-05
+GEM,D0.10,"Glyoxylate and dicarboxylate metabolism",7,100,0,-0.268501295697365
+GEM,D0.10,"Growth",8,100,0,-5.32987578880449
+GEM,D0.10,"Histidine metabolism",11,81.8181818181818,18.1818181818182,-0.27025201093903
+GEM,D0.10,"Inositol phosphate metabolism",210,86.6666666666667,13.3333333333333,-0.27025421441733
+GEM,D0.10,"Lipoic acid metabolism",5,0,100,1653.18493448515
+GEM,D0.10,"Lysine metabolism",8,87.5,12.5,-0.263635206503999
+GEM,D0.10,"N-glycan biosynthesis",4,50,50,-5.32987578896983
+GEM,D0.10,"Nicotinate and nicotinamide metabolism",16,25,75,1.49275652540979
+GEM,D0.10,"Nitrogen metabolism",3,0,100,12.182229733481
+GEM,D0.10,"One carbon pool by folate",10,100,0,-0.270252922906818
+GEM,D0.10,"Oxidative phosphorylation",12,58.3333333333333,16.6666666666667,-0.179810770668217
+GEM,D0.10,"Pantothenate and coa biosynthesis",8,100,0,-0.268190458010582
+GEM,D0.10,"Pentose phosphate pathway",14,42.8571428571429,0,-1.72758949300415e-05
+GEM,D0.10,"Phenylalanine metabolism",5,80,20,-0.266940684153541
+GEM,D0.10,"Phenylalanine, tyrosine and tryptophan biosynthesis",21,85.7142857142857,0,-0.270255638331688
+GEM,D0.10,"Phosphatidylinositol signaling system",2,100,0,-0.270256858132293
+GEM,D0.10,"Porphyrin and chlorophyll metabolism",13,0,100,1.50563003602982
+GEM,D0.10,"Propanoate metabolism",4,100,0,-0.270251997223445
+GEM,D0.10,"Purine metabolism",77,80.5194805194805,16.8831168831169,-0.263636403742067
+GEM,D0.10,"Pyrimidine metabolism",55,87.2727272727273,9.09090909090909,-0.26363403676395
+GEM,D0.10,"Pyruvate metabolism",21,71.4285714285714,19.047619047619,-0.262291729710683
+GEM,D0.10,"Riboflavin metabolism",13,30.7692307692308,61.5384615384615,-0.270253966478083
+GEM,D0.10,"SLIME reaction",170,40.5882352941176,58.2352941176471,-0.270251870457259
+GEM,D0.10,"Sphingoglycolipid metabolism",170,52.9411764705882,47.0588235294118,-0.270251117716467
+GEM,D0.10,"Sphingolipid metabolism",56,35.7142857142857,64.2857142857143,-0.25642035411619
+GEM,D0.10,"Starch and sucrose metabolism",17,58.8235294117647,41.1764705882353,-0.270253771436378
+GEM,D0.10,"Steroid biosynthesis",42,97.6190476190476,2.38095238095238,-0.270253893051169
+GEM,D0.10,"Sulfur metabolism",10,100,0,-0.27025162267438
+GEM,D0.10,"Terpenoid backbone biosynthesis",16,43.75,31.25,-0.263633203151052
+GEM,D0.10,"Thiamine metabolism",12,50,33.3333333333333,-0.241738721065193
+GEM,D0.10,"Threonylcarbamoyladenosine metabolism",1,0,100,NaN
+GEM,D0.10,"Transport [c, ce]",31,93.5483870967742,6.45161290322581,-0.270253288091132
+GEM,D0.10,"Transport [c, e]",209,67.9425837320574,30.1435406698565,-0.263634597536605
+GEM,D0.10,"Transport [c, er]",21,61.9047619047619,33.3333333333333,-0.247293881982821
+GEM,D0.10,"Transport [c, erm]",61,67.2131147540984,27.8688524590164,-0.00804351805983291
+GEM,D0.10,"Transport [c, g]",9,88.8888888888889,11.1111111111111,-0.26694277456734
+GEM,D0.10,"Transport [c, gm]",6,83.3333333333333,0,-0.00685259763293478
+GEM,D0.10,"Transport [c, lp]",33,48.4848484848485,51.5151515151515,56.3245098239577
+GEM,D0.10,"Transport [c, m]",105,49.5238095238095,39.0476190476191,-0.263630956750529
+GEM,D0.10,"Transport [c, mm]",13,84.6153846153846,7.69230769230769,-0.26993562349645
+GEM,D0.10,"Transport [c, n]",35,45.7142857142857,54.2857142857143,-0.214084282779822
+GEM,D0.10,"Transport [c, p]",39,94.8717948717949,5.12820512820513,-0.263633956019531
+GEM,D0.10,"Transport [c, v]",46,23.9130434782609,76.0869565217391,29.5430089815162
+GEM,D0.10,"Transport [c, vm]",14,92.8571428571429,0,-0.270254160141669
+GEM,D0.10,"Transport [ce, erm]",60,78.3333333333333,21.6666666666667,-0.270250978372782
+GEM,D0.10,"Transport [e, ce]",1,100,0,-0.270255929295746
+GEM,D0.10,"Transport [er, g]",40,55,45,-0.2702521660939
+GEM,D0.10,"Transport [erm, er]",4,75,0,-0.231356045683654
+GEM,D0.10,"Transport [erm, gm]",40,95,0,-0.263627949571679
+GEM,D0.10,"Transport [erm, lp]",78,91.025641025641,8.97435897435897,-0.176864903553973
+GEM,D0.10,"Transport [erm, mm]",30,66.6666666666667,26.6666666666667,-0.0614092346782304
+GEM,D0.10,"Transport [erm, n]",8,100,0,-0.270255140954722
+GEM,D0.10,"Transport [erm, vm]",40,75,20,-0.263633881126899
+GEM,D0.10,"Transport [m, mm]",6,83.3333333333333,16.6666666666667,-0.270253745866427
+GEM,D0.10,"Transport [p, m]",5,60,40,-0.0416789283298055
+GEM,D0.10,"Transport [vm, ce]",8,100,0,-0.270255152599957
+GEM,D0.10,"Transport [vm, gm]",8,100,0,-0.270252418936636
+GEM,D0.10,"Transport between c and e",1,0,100,1.5056264503612
+GEM,D0.10,"Transport[c, e]",1,100,0,-0.270256148148253
+GEM,D0.10,"Tryptophan metabolism",15,40,60,-0.263635711873891
+GEM,D0.10,"Tyrosine metabolism",8,75,12.5,-0.270255965056537
+GEM,D0.10,"Ubiquinone and other terpenoid-quinone biosynthesis",10,0,100,NaN
+GEM,D0.10,"Valine, leucine and isoleucine metabolism",20,90,10,-0.265674241800606
+GEM,D0.10,"Vitamin b6 metabolism",5,80,20,-0.270254683529863
+GEM,D0.10,"tRNA metabolism",30,63.3333333333333,36.6666666666667,-5.32987578870889
+uncalibrated,D0.10,"Alanine, aspartate and glutamate metabolism",18,0,88.8888888888889,0.00899771169670726
+uncalibrated,D0.10,"Alternate carbon metabolism",1,0,100,0.00899895336912436
+uncalibrated,D0.10,"Amino sugar and nucleotide sugar metabolism",6,66.6666666666667,33.3333333333333,-5.19316625656804
+uncalibrated,D0.10,"Arginine and proline metabolism",20,0,70,0.0089966694188382
+uncalibrated,D0.10,"Arginine biosynthesis",11,0,63.6363636363636,0.00899540245801248
+uncalibrated,D0.10,"Ascospore biosynthesis",2,0,50,0.00907911887730417
+uncalibrated,D0.10,"Beta-alanine metabolism",4,0,100,0.00899729081976217
+uncalibrated,D0.10,"Biosynthesis of unsaturated fatty acids",41,2.4390243902439,87.8048780487805,0.00899785545097318
+uncalibrated,D0.10,"Butanoate metabolism",3,0,66.6666666666667,0.0089977533432136
+uncalibrated,D0.10,"Carnitine metabolism",3,0,66.6666666666667,0.012639707291408
+uncalibrated,D0.10,"Cellular response to anaerobic conditions",2,0,0,1.07226522250977e-08
+uncalibrated,D0.10,"Citrate cycle (TCA cycle)",19,0,36.8421052631579,3.88874396933747e-06
+uncalibrated,D0.10,"Complex alcohol metabolism",20,0,70,0.00899662268131274
+uncalibrated,D0.10,"Cysteine and methionine metabolism",23,0,95.6521739130435,0.00899777820861361
+uncalibrated,D0.10,"Dipeptidases",3,0,66.6666666666667,0.0090801292888245
+uncalibrated,D0.10,"Exchange reaction",152,0.657894736842105,79.6052631578947,0.00899772121684798
+uncalibrated,D0.10,"Fatty acid biosynthesis",30,0,90,13.0791919132078
+uncalibrated,D0.10,"Fatty acid degradation",82,0,69.5121951219512,0.00899686397626697
+uncalibrated,D0.10,"Fatty acid ester pathway",29,0,82.7586206896552,0.00907877650553888
+uncalibrated,D0.10,"Folate biosynthesis",9,0,33.3333333333333,9.28945665621426e-09
+uncalibrated,D0.10,"Fructose and mannose metabolism",5,20,60,0.00899589955923416
+uncalibrated,D0.10,"Galactose metabolism",3,0,100,0.911649767524013
+uncalibrated,D0.10,"Glutathione metabolism",11,0,81.8181818181818,0.00907953923851364
+uncalibrated,D0.10,"Glycerolipid metabolism",335,0.895522388059702,78.5074626865672,0.00908048325175551
+uncalibrated,D0.10,"Glycerophospholipid metabolism",436,16.0550458715596,75.9174311926605,0.0181529057892447
+uncalibrated,D0.10,"Glycine, serine and threonine metabolism",24,0,58.3333333333333,0.00442032522694387
+uncalibrated,D0.10,"Glycolysis / gluconeogenesis",24,4.16666666666667,33.3333333333333,6.59440937940346e-07
+uncalibrated,D0.10,"Glyoxylate and dicarboxylate metabolism",7,14.2857142857143,85.7142857142857,0.00541374207366638
+uncalibrated,D0.10,"Growth",8,0,0,0
+uncalibrated,D0.10,"Histidine metabolism",9,0,0,5.0991205143792e-06
+uncalibrated,D0.10,"Inositol phosphate metabolism",182,0,95.0549450549451,0.00899745374140793
+uncalibrated,D0.10,"Lipoic acid metabolism",4,0,100,14.9923349468178
+uncalibrated,D0.10,"Lysine metabolism",8,0,100,0.0181508114950229
+uncalibrated,D0.10,"N-glycan biosynthesis",2,50,0,-2.53468686327038
+uncalibrated,D0.10,"Nicotinate and nicotinamide metabolism",9,11.1111111111111,33.3333333333333,-1.29358439105136e-07
+uncalibrated,D0.10,"Nitrogen metabolism",2,0,100,12.003229545422
+uncalibrated,D0.10,"One carbon pool by folate",10,0,70,0.00640060638253028
+uncalibrated,D0.10,"Oxidative phosphorylation",12,0,58.3333333333333,0.00755111919225672
+uncalibrated,D0.10,"Pantothenate and coa biosynthesis",8,0,100,0.00899810837374624
+uncalibrated,D0.10,"Pentose phosphate pathway",14,0,42.8571428571429,8.98183514913341e-07
+uncalibrated,D0.10,"Phenylalanine metabolism",4,0,75,0.00899770460406989
+uncalibrated,D0.10,"Phenylalanine, tyrosine and tryptophan biosynthesis",21,0,71.4285714285714,0.00899825463449586
+uncalibrated,D0.10,"Phosphatidylinositol signaling system",2,0,100,0.00899707122001287
+uncalibrated,D0.10,"Porphyrin and chlorophyll metabolism",10,0,100,0.00899758332797905
+uncalibrated,D0.10,"Propanoate metabolism",4,0,75,0.00899828106220064
+uncalibrated,D0.10,"Purine metabolism",67,0,79.1044776119403,0.00899737229214678
+uncalibrated,D0.10,"Pyrimidine metabolism",50,0,84,0.00899794025195993
+uncalibrated,D0.10,"Pyruvate metabolism",20,0,75,0.00899805130935758
+uncalibrated,D0.10,"Riboflavin metabolism",10,0,70,1.03386051604631e-05
+uncalibrated,D0.10,"SLIME reaction",74,8.10810810810811,66.2162162162162,0.00899650857897636
+uncalibrated,D0.10,"Sphingoglycolipid metabolism",158,30.379746835443,68.9873417721519,0.00899655260263882
+uncalibrated,D0.10,"Sphingolipid metabolism",35,22.8571428571429,77.1428571428571,0.0089980292974759
+uncalibrated,D0.10,"Starch and sucrose metabolism",10,0,60,0.00899665547140476
+uncalibrated,D0.10,"Steroid biosynthesis",41,0,100,0.00899823750665633
+uncalibrated,D0.10,"Sulfur metabolism",10,0,90,0.00899771219258836
+uncalibrated,D0.10,"Terpenoid backbone biosynthesis",11,0,63.6363636363636,0.00899662433047142
+uncalibrated,D0.10,"Thiamine metabolism",11,9.09090909090909,36.3636363636364,2.95951702098524e-06
+uncalibrated,D0.10,"Transport [c, ce]",31,0,93.5483870967742,0.00899783184551145
+uncalibrated,D0.10,"Transport [c, e]",155,1.29032258064516,80,0.00899763235786196
+uncalibrated,D0.10,"Transport [c, er]",18,16.6666666666667,61.1111111111111,0.00899787602982097
+uncalibrated,D0.10,"Transport [c, erm]",59,6.77966101694915,54.2372881355932,0.00399866769509697
+uncalibrated,D0.10,"Transport [c, g]",8,0,87.5,0.00899656615353166
+uncalibrated,D0.10,"Transport [c, gm]",6,0,33.3333333333333,0.000115241040686695
+uncalibrated,D0.10,"Transport [c, lp]",32,0,68.75,6.54409481022085
+uncalibrated,D0.10,"Transport [c, m]",78,0,69.2307692307692,0.00899747107009868
+uncalibrated,D0.10,"Transport [c, mm]",13,53.8461538461538,30.7692307692308,-0.0305953594499533
+uncalibrated,D0.10,"Transport [c, n]",20,0,80,0.00899665124205742
+uncalibrated,D0.10,"Transport [c, p]",39,2.56410256410256,87.1794871794872,0.00899798670468387
+uncalibrated,D0.10,"Transport [c, v]",34,0,97.0588235294118,0.912951816399539
+uncalibrated,D0.10,"Transport [c, vm]",14,0,92.8571428571429,0.0089974922505459
+uncalibrated,D0.10,"Transport [ce, erm]",50,8,84,0.00899751169063337
+uncalibrated,D0.10,"Transport [e, ce]",1,0,0,4.40961700999274e-06
+uncalibrated,D0.10,"Transport [er, g]",24,16.6666666666667,70.8333333333333,0.00899635476134534
+uncalibrated,D0.10,"Transport [erm, er]",4,0,75,0.00625403328584865
+uncalibrated,D0.10,"Transport [erm, gm]",40,2.5,80,0.00510599005860944
+uncalibrated,D0.10,"Transport [erm, lp]",77,1.2987012987013,59.7402597402597,0.00846545626072263
+uncalibrated,D0.10,"Transport [erm, mm]",30,0,73.3333333333333,0.0108190512232579
+uncalibrated,D0.10,"Transport [erm, n]",8,0,100,0.00899662968863538
+uncalibrated,D0.10,"Transport [erm, vm]",32,0,78.125,0.00899685017471971
+uncalibrated,D0.10,"Transport [m, mm]",6,16.6666666666667,83.3333333333333,0.00899772158223048
+uncalibrated,D0.10,"Transport [p, m]",5,0,100,0.0089977153034074
+uncalibrated,D0.10,"Transport [vm, ce]",8,0,87.5,0.00899808086278534
+uncalibrated,D0.10,"Transport [vm, gm]",8,0,100,0.00899672158819724
+uncalibrated,D0.10,"Transport between c and e",1,0,100,0.00899126508566124
+uncalibrated,D0.10,"Transport[c, e]",1,0,100,0.00899706964579121
+uncalibrated,D0.10,"Tryptophan metabolism",11,0,81.8181818181818,0.00907911677835897
+uncalibrated,D0.10,"Tyrosine metabolism",7,0,0,4.84405735978609e-06
+uncalibrated,D0.10,"Valine, leucine and isoleucine metabolism",18,0,100,0.00907849549966263
+uncalibrated,D0.10,"Vitamin b6 metabolism",4,0,100,0.00899749924425825
+uncalibrated,D0.10,"tRNA metabolism",19,0,0,0
+calibrated,D0.10,"Alanine, aspartate and glutamate metabolism",18,11.1111111111111,50,0.00274486511068377
+calibrated,D0.10,"Alternate carbon metabolism",1,0,0,4.36654487272856e-06
+calibrated,D0.10,"Amino sugar and nucleotide sugar metabolism",7,0,71.4285714285714,393.83714289042
+calibrated,D0.10,"Arginine and proline metabolism",23,13.0434782608696,21.7391304347826,2.41163792615607e-06
+calibrated,D0.10,"Arginine biosynthesis",11,0,36.3636363636364,2.06609710027078e-06
+calibrated,D0.10,"Ascospore biosynthesis",2,0,100,0.0325728969122744
+calibrated,D0.10,"Beta-alanine metabolism",4,0,0,3.09371149629214e-06
+calibrated,D0.10,"Biosynthesis of unsaturated fatty acids",43,0,37.2093023255814,3.92309519822957e-06
+calibrated,D0.10,"Biotin metabolism",1,0,100,NaN
+calibrated,D0.10,"Butanoate metabolism",3,0,33.3333333333333,3.01830988114939e-06
+calibrated,D0.10,"C5-branched dibasic acid metabolism",2,0,100,NaN
+calibrated,D0.10,"Carnitine metabolism",3,0,66.6666666666667,0.0090785098056059
+calibrated,D0.10,"Cellular response to anaerobic conditions",2,0,0,8.31752302457261e-11
+calibrated,D0.10,"Citrate cycle (TCA cycle)",19,10.5263157894737,26.3157894736842,3.91795674800283e-07
+calibrated,D0.10,"Complex alcohol metabolism",21,0,38.0952380952381,3.54788001486989e-06
+calibrated,D0.10,"Cyclic nucleotide metabolism",3,0,100,NaN
+calibrated,D0.10,"Cysteine and methionine metabolism",23,0,43.4782608695652,4.28048823424699e-06
+calibrated,D0.10,"Dipeptidases",7,0,85.7142857142857,0.00907655131124158
+calibrated,D0.10,"Exchange reaction",188,0,59.5744680851064,0.00135788674852417
+calibrated,D0.10,"Fatty acid biosynthesis",38,44.7368421052632,44.7368421052632,-0.892591783744361
+calibrated,D0.10,"Fatty acid degradation",82,0,80.4878048780488,0.0333835672030015
+calibrated,D0.10,"Fatty acid ester pathway",29,0,65.5172413793103,0.00907515750957803
+calibrated,D0.10,"Folate biosynthesis",9,0,33.3333333333333,3.12886591461816e-06
+calibrated,D0.10,"Fructose and mannose metabolism",7,0,42.8571428571429,2.23254120672529e-06
+calibrated,D0.10,"Galactose metabolism",6,0,100,0.911649742759692
+calibrated,D0.10,"Glutathione metabolism",12,0,33.3333333333333,3.29321158545164e-06
+calibrated,D0.10,"Glycerolipid metabolism",343,53.3527696793003,18.6588921282799,-0.21093513474249
+calibrated,D0.10,"Glycerophospholipid metabolism",466,54.9356223175966,30.0429184549356,-0.700483155198612
+calibrated,D0.10,"Glycine, serine and threonine metabolism",24,0,50,0.00202841316451204
+calibrated,D0.10,"Glycolysis / gluconeogenesis",25,4,20,6.46167211664329e-07
+calibrated,D0.10,"Glyoxylate and dicarboxylate metabolism",7,0,57.1428571428571,0.00240641958663845
+calibrated,D0.10,"Growth",8,0,0,0
+calibrated,D0.10,"Histidine metabolism",9,0,0,2.55348118930643e-06
+calibrated,D0.10,"Inositol phosphate metabolism",209,8.61244019138756,23.444976076555,3.41048170685603e-06
+calibrated,D0.10,"Lipoic acid metabolism",4,100,0,-0.770441581342313
+calibrated,D0.10,"Lysine metabolism",8,12.5,87.5,0.00907583252428854
+calibrated,D0.10,"N-glycan biosynthesis",2,0,0,1.3857229295896e-07
+calibrated,D0.10,"Nicotinate and nicotinamide metabolism",14,7.14285714285714,71.4285714285714,1.6742226140427
+calibrated,D0.10,"Nitrogen metabolism",3,66.6666666666667,33.3333333333333,-0.999935554482458
+calibrated,D0.10,"One carbon pool by folate",10,0,30,4.12302921080877e-06
+calibrated,D0.10,"Oxidative phosphorylation",12,0,41.6666666666667,2.9753011496581e-06
+calibrated,D0.10,"Pantothenate and coa biosynthesis",8,0,25,3.18880152624065e-06
+calibrated,D0.10,"Pentose phosphate pathway",14,0,14.2857142857143,6.10936961544162e-07
+calibrated,D0.10,"Phenylalanine metabolism",4,0,25,3.94143574256329e-06
+calibrated,D0.10,"Phenylalanine, tyrosine and tryptophan biosynthesis",21,0,9.52380952380952,2.6873403784337e-06
+calibrated,D0.10,"Phosphatidylinositol signaling system",2,0,0,3.79509589339002e-06
+calibrated,D0.10,"Porphyrin and chlorophyll metabolism",13,23.0769230769231,69.2307692307692,0.410925107774819
+calibrated,D0.10,"Propanoate metabolism",4,75,0,-0.00898961129924481
+calibrated,D0.10,"Purine metabolism",77,0,55.8441558441558,0.000544552117936776
+calibrated,D0.10,"Pyrimidine metabolism",55,3.63636363636364,56.3636363636364,0.00326373447450674
+calibrated,D0.10,"Pyruvate metabolism",21,0,52.3809523809524,0.00227504659137574
+calibrated,D0.10,"Riboflavin metabolism",11,18.1818181818182,54.5454545454545,7.81963926391591e-12
+calibrated,D0.10,"SLIME reaction",154,5.84415584415584,67.5324675324675,2.94266007651947e-06
+calibrated,D0.10,"Sphingoglycolipid metabolism",170,21.1764705882353,41.1764705882353,3.20268431519607e-06
+calibrated,D0.10,"Sphingolipid metabolism",55,9.09090909090909,65.4545454545455,3.16949325165144e-06
+calibrated,D0.10,"Starch and sucrose metabolism",16,0,50,2.75232831759952e-06
+calibrated,D0.10,"Steroid biosynthesis",42,4.76190476190476,16.6666666666667,2.80178014739107e-06
+calibrated,D0.10,"Sulfur metabolism",10,0,40,3.93884309013982e-06
+calibrated,D0.10,"Terpenoid backbone biosynthesis",14,0,42.8571428571429,2.85337544504004e-06
+calibrated,D0.10,"Thiamine metabolism",12,0,33.3333333333333,3.52284666753013e-06
+calibrated,D0.10,"Threonylcarbamoyladenosine metabolism",1,0,100,NaN
+calibrated,D0.10,"Transport [c, ce]",31,32.258064516129,35.4838709677419,3.35943034624881e-06
+calibrated,D0.10,"Transport [c, e]",188,0,57.9787234042553,5.81282669209385e-06
+calibrated,D0.10,"Transport [c, er]",21,0,61.9047619047619,0.00907716786851113
+calibrated,D0.10,"Transport [c, erm]",61,40.9836065573771,16.3934426229508,3.97734301859657e-07
+calibrated,D0.10,"Transport [c, g]",9,0,22.2222222222222,3.43497150875593e-06
+calibrated,D0.10,"Transport [c, gm]",6,0,0,2.04448674322409e-06
+calibrated,D0.10,"Transport [c, lp]",32,71.875,0,-0.593572179568886
+calibrated,D0.10,"Transport [c, m]",99,9.09090909090909,53.5353535353535,4.0768357832417e-06
+calibrated,D0.10,"Transport [c, mm]",13,30.7692307692308,30.7692307692308,4.72493850694005e-06
+calibrated,D0.10,"Transport [c, n]",34,50,44.1176470588235,-0.437951141554193
+calibrated,D0.10,"Transport [c, p]",39,0,66.6666666666667,0.0090776407137677
+calibrated,D0.10,"Transport [c, v]",39,0,82.0512820512821,0.912951322825538
+calibrated,D0.10,"Transport [c, vm]",14,0,28.5714285714286,3.71612750942066e-06
+calibrated,D0.10,"Transport [ce, erm]",60,5,51.6666666666667,4.77278857999059e-06
+calibrated,D0.10,"Transport [e, ce]",1,0,0,2.91428348172974e-06
+calibrated,D0.10,"Transport [er, g]",39,2.56410256410256,53.8461538461538,2.75883224878905e-06
+calibrated,D0.10,"Transport [erm, er]",4,0,25,0.000234068726150138
+calibrated,D0.10,"Transport [erm, gm]",40,17.5,45,7.46859734818616e-05
+calibrated,D0.10,"Transport [erm, lp]",78,42.3076923076923,24.3589743589744,1.42186663555903e-06
+calibrated,D0.10,"Transport [erm, mm]",30,60,23.3333333333333,-0.00218405289083519
+calibrated,D0.10,"Transport [erm, n]",8,100,0,-0.513427666677954
+calibrated,D0.10,"Transport [erm, vm]",40,20,32.5,3.13224438462772e-06
+calibrated,D0.10,"Transport [m, mm]",6,0,16.6666666666667,3.05160720420612e-06
+calibrated,D0.10,"Transport [p, m]",5,0,100,0.410231015655464
+calibrated,D0.10,"Transport [vm, ce]",8,0,0,4.16205040712759e-06
+calibrated,D0.10,"Transport [vm, gm]",8,0,0,2.99961266739605e-06
+calibrated,D0.10,"Transport between c and e",1,0,100,1.74796079837961
+calibrated,D0.10,"Transport[c, e]",1,0,0,1.373685783095e-06
+calibrated,D0.10,"Tryptophan metabolism",15,6.66666666666667,66.6666666666667,0.00907520990257465
+calibrated,D0.10,"Tyrosine metabolism",8,0,12.5,2.76185749468052e-06
+calibrated,D0.10,"Ubiquinone and other terpenoid-quinone biosynthesis",10,0,100,NaN
+calibrated,D0.10,"Valine, leucine and isoleucine metabolism",20,0,65,0.00449122611364417
+calibrated,D0.10,"Vitamin b6 metabolism",5,0,20,2.3063920384773e-06
+calibrated,D0.10,"tRNA metabolism",24,0,20.8333333333333,0
+GEM,batch,"Alanine, aspartate and glutamate metabolism",18,0,100,5.99641594523877
+GEM,batch,"Alternate carbon metabolism",1,0,100,7.57782776773657
+GEM,batch,"Amino sugar and nucleotide sugar metabolism",6,0,100,1.61977372617654
+GEM,batch,"Arginine and proline metabolism",20,0,100,3.44789017336286
+GEM,batch,"Arginine biosynthesis",11,0,100,12.8086293078491
+GEM,batch,"Ascospore biosynthesis",2,0,100,15.9338142712213
+GEM,batch,"Beta-alanine metabolism",4,0,100,8.26921296997681
+GEM,batch,"Biosynthesis of unsaturated fatty acids",41,0,100,45.5688771567891
+GEM,batch,"Butanoate metabolism",3,66.6666666666667,33.3333333333333,-0.991640115055501
+GEM,batch,"Carnitine metabolism",3,0,100,1.38523454612987
+GEM,batch,"Cellular response to anaerobic conditions",3,0,100,14724.6472165884
+GEM,batch,"Citrate cycle (TCA cycle)",20,0,100,9323.21672692898
+GEM,batch,"Complex alcohol metabolism",20,25,75,0.149513659140684
+GEM,batch,"Cysteine and methionine metabolism",23,13.0434782608696,86.9565217391304,5.554831074252
+GEM,batch,"Dipeptidases",3,33.3333333333333,66.6666666666667,0.0745863576170656
+GEM,batch,"Exchange reaction",157,21.0191082802548,78.9808917197452,1.48667861712728
+GEM,batch,"Fatty acid biosynthesis",30,0,100,26462485.6903455
+GEM,batch,"Fatty acid degradation",82,0,100,9.25140484150848
+GEM,batch,"Fatty acid ester pathway",29,13.7931034482759,86.2068965517241,3.7624583687577
+GEM,batch,"Folate biosynthesis",9,0,100,1.61977372598477
+GEM,batch,"Fructose and mannose metabolism",5,20,80,1.61977372590827
+GEM,batch,"Galactose metabolism",3,0,100,1471798.25458033
+GEM,batch,"Glutathione metabolism",11,0,100,6.76219917790369
+GEM,batch,"Glycerolipid metabolism",336,2.38095238095238,97.6190476190476,79.339478650393
+GEM,batch,"Glycerophospholipid metabolism",409,14.9144254278729,85.0855745721271,127.025636027354
+GEM,batch,"Glycine, serine and threonine metabolism",24,0,100,8.58464056167803
+GEM,batch,"Glycolysis / gluconeogenesis",24,8.33333333333333,91.6666666666667,1542.09138600561
+GEM,batch,"Glyoxylate and dicarboxylate metabolism",7,0,100,3.41449408945339
+GEM,batch,"Growth",8,0,100,1.61977372635187
+GEM,batch,"Histidine metabolism",9,0,100,3.61609033991992
+GEM,batch,"Inositol phosphate metabolism",182,0,100,17.4907832039726
+GEM,batch,"Lipoic acid metabolism",4,0,100,384088513.882964
+GEM,batch,"Lysine metabolism",8,0,100,1.65559668763897
+GEM,batch,"N-glycan biosynthesis",2,0,100,1.61977372590827
+GEM,batch,"Nicotinate and nicotinamide metabolism",12,58.3333333333333,41.6666666666667,-0.56714294075722
+GEM,batch,"Nitrogen metabolism",2,0,100,3018663.00760509
+GEM,batch,"One carbon pool by folate",10,10,90,8.4070287105881
+GEM,batch,"Oxidative phosphorylation",12,16.6666666666667,83.3333333333333,3.4895932949548
+GEM,batch,"Pantothenate and coa biosynthesis",8,0,100,7.44324747563573
+GEM,batch,"Pentose phosphate pathway",14,0,100,12431.0108454623
+GEM,batch,"Phenylalanine metabolism",4,0,100,0.173859998077762
+GEM,batch,"Phenylalanine, tyrosine and tryptophan biosynthesis",21,0,100,2.99469239173369
+GEM,batch,"Phosphatidylinositol signaling system",2,0,100,1254.01435139566
+GEM,batch,"Porphyrin and chlorophyll metabolism",10,90,10,-0.948947515985848
+GEM,batch,"Propanoate metabolism",4,0,100,13.0872404974706
+GEM,batch,"Purine metabolism",67,0,100,5.77760248995498
+GEM,batch,"Pyrimidine metabolism",50,0,100,4.83589975677416
+GEM,batch,"Pyruvate metabolism",21,4.76190476190476,95.2380952380952,6.82348982077315
+GEM,batch,"Riboflavin metabolism",9,0,100,33.4002105242089
+GEM,batch,"SLIME reaction",106,33.9622641509434,66.0377358490566,9.59136552911016
+GEM,batch,"Sphingoglycolipid metabolism",147,45.578231292517,54.421768707483,15.7995837673489
+GEM,batch,"Sphingolipid metabolism",38,39.4736842105263,60.5263157894737,8.03738717732663
+GEM,batch,"Starch and sucrose metabolism",10,0,100,3.4715818472793
+GEM,batch,"Steroid biosynthesis",41,0,100,457.617531375507
+GEM,batch,"Sulfur metabolism",10,0,100,4.70178570544275
+GEM,batch,"Terpenoid backbone biosynthesis",11,0,100,1.61995590037575
+GEM,batch,"Thiamine metabolism",11,27.2727272727273,72.7272727272727,24.0843153645526
+GEM,batch,"Transport [c, ce]",31,0,100,19.9386596348478
+GEM,batch,"Transport [c, e]",159,20.7547169811321,77.3584905660377,1.63370952418865
+GEM,batch,"Transport [c, er]",20,15,80,3.47774979921475
+GEM,batch,"Transport [c, erm]",64,0,98.4375,17.6511301270795
+GEM,batch,"Transport [c, g]",8,0,100,3.11545122204702
+GEM,batch,"Transport [c, gm]",6,0,100,21.2899659269592
+GEM,batch,"Transport [c, lp]",32,0,100,73180.0175140994
+GEM,batch,"Transport [c, m]",80,11.25,88.75,3.79415220703394
+GEM,batch,"Transport [c, mm]",10,20,80,6.96876051201395
+GEM,batch,"Transport [c, n]",27,25.9259259259259,74.0740740740741,17.4907751723254
+GEM,batch,"Transport [c, p]",40,2.5,97.5,12.9156015234009
+GEM,batch,"Transport [c, v]",34,8.82352941176471,91.1764705882353,7085637.59760613
+GEM,batch,"Transport [c, vm]",14,0,100,5.7925356395447
+GEM,batch,"Transport [ce, erm]",51,13.7254901960784,86.2745098039216,19.1432211217269
+GEM,batch,"Transport [e, ce]",1,0,100,4.82686327343413
+GEM,batch,"Transport [er, g]",29,31.0344827586207,68.9655172413793,42.2451416427024
+GEM,batch,"Transport [erm, er]",4,0,75,7.51734735196865
+GEM,batch,"Transport [erm, gm]",40,0,100,20.4864750466032
+GEM,batch,"Transport [erm, lp]",78,0,100,324.142004314329
+GEM,batch,"Transport [erm, mm]",30,0,100,9.95211279512233
+GEM,batch,"Transport [erm, n]",8,0,100,17.4907828959445
+GEM,batch,"Transport [erm, vm]",32,0,100,7.02960957670562
+GEM,batch,"Transport [m, mm]",5,0,100,6.83440426868327
+GEM,batch,"Transport [p, m]",5,0,100,3.40949835319919
+GEM,batch,"Transport [vm, ce]",8,0,100,NaN
+GEM,batch,"Transport [vm, gm]",8,0,100,NaN
+GEM,batch,"Transport between c and e",1,100,0,-0.948947496002585
+GEM,batch,"Transport[c, e]",1,0,100,1.85154136404206
+GEM,batch,"Tryptophan metabolism",11,36.3636363636364,63.6363636363636,0.787743016014858
+GEM,batch,"Tyrosine metabolism",7,0,100,2.99469145408344
+GEM,batch,"Valine, leucine and isoleucine metabolism",18,16.6666666666667,83.3333333333333,0.270588642271429
+GEM,batch,"Vitamin b6 metabolism",4,0,100,5.78721363711414
+GEM,batch,"tRNA metabolism",20,0,100,1.6197737263133
+uncalibrated,batch,"Alanine, aspartate and glutamate metabolism",18,0,100,1.88200598264471
+uncalibrated,batch,"Alternate carbon metabolism",1,0,100,1.23952897685096
+uncalibrated,batch,"Amino sugar and nucleotide sugar metabolism",6,0,100,1.53256451497032
+uncalibrated,batch,"Arginine and proline metabolism",20,0,100,1.23087541660613
+uncalibrated,batch,"Arginine biosynthesis",11,9.09090909090909,90.9090909090909,1.68310632024058
+uncalibrated,batch,"Ascospore biosynthesis",2,0,100,3.85419199412272
+uncalibrated,batch,"Beta-alanine metabolism",4,0,100,1.23024058904573
+uncalibrated,batch,"Biosynthesis of unsaturated fatty acids",41,2.4390243902439,97.5609756097561,6.60766409492818
+uncalibrated,batch,"Butanoate metabolism",3,66.6666666666667,33.3333333333333,-0.994977461422396
+uncalibrated,batch,"Carnitine metabolism",3,0,100,0.258565444345567
+uncalibrated,batch,"Cellular response to anaerobic conditions",3,33.3333333333333,66.6666666666667,2.11705027233055
+uncalibrated,batch,"Citrate cycle (TCA cycle)",20,15,85,2.32706782306949
+uncalibrated,batch,"Complex alcohol metabolism",20,85,15,-0.445720442161362
+uncalibrated,batch,"Cysteine and methionine metabolism",23,30.4347826086957,69.5652173913043,1.01261049082443
+uncalibrated,batch,"Dipeptidases",3,66.6666666666667,33.3333333333333,-0.445895064491841
+uncalibrated,batch,"Exchange reaction",159,48.4276729559748,51.5723270440252,-0.0133215892071577
+uncalibrated,batch,"Fatty acid biosynthesis",30,0,100,85.6965018745322
+uncalibrated,batch,"Fatty acid degradation",82,6.09756097560976,93.9024390243902,1.67605296884608
+uncalibrated,batch,"Fatty acid ester pathway",29,37.9310344827586,62.0689655172414,0.428202372975364
+uncalibrated,batch,"Folate biosynthesis",13,0,100,1.59256655429156
+uncalibrated,batch,"Fructose and mannose metabolism",5,40,60,1.324830154571
+uncalibrated,batch,"Galactose metabolism",3,0,100,2.07833851436958
+uncalibrated,batch,"Glutathione metabolism",11,9.09090909090909,90.9090909090909,1.48956154504025
+uncalibrated,batch,"Glycerolipid metabolism",336,8.33333333333333,91.6666666666667,8.16288585760217
+uncalibrated,batch,"Glycerophospholipid metabolism",431,11.368909512761,88.631090487239,35.341020508591
+uncalibrated,batch,"Glycine, serine and threonine metabolism",24,0,100,1.36305617413375
+uncalibrated,batch,"Glycolysis / gluconeogenesis",24,29.1666666666667,70.8333333333333,1.53111923242988
+uncalibrated,batch,"Glyoxylate and dicarboxylate metabolism",7,14.2857142857143,85.7142857142857,0.95614821757004
+uncalibrated,batch,"Growth",8,0,100,1.58934178076753
+uncalibrated,batch,"Histidine metabolism",9,0,100,0.651270449270604
+uncalibrated,batch,"Inositol phosphate metabolism",183,0.546448087431694,99.4535519125683,1.88810909469795
+uncalibrated,batch,"Lipoic acid metabolism",4,0,100,115.103565532306
+uncalibrated,batch,"Lysine metabolism",8,0,100,0.441873065403032
+uncalibrated,batch,"N-glycan biosynthesis",2,0,100,1.58934194099386
+uncalibrated,batch,"Nicotinate and nicotinamide metabolism",12,58.3333333333333,41.6666666666667,-0.573493072153715
+uncalibrated,batch,"Nitrogen metabolism",2,0,100,35.7846325766328
+uncalibrated,batch,"One carbon pool by folate",10,10,90,1.54062086843644
+uncalibrated,batch,"Oxidative phosphorylation",12,16.6666666666667,83.3333333333333,1.17178240475879
+uncalibrated,batch,"Pantothenate and coa biosynthesis",8,25,75,0.314502689971113
+uncalibrated,batch,"Pentose phosphate pathway",14,0,100,1.6558449715341
+uncalibrated,batch,"Phenylalanine metabolism",4,100,0,-0.381340162965757
+uncalibrated,batch,"Phenylalanine, tyrosine and tryptophan biosynthesis",21,33.3333333333333,66.6666666666667,0.469012956866574
+uncalibrated,batch,"Phosphatidylinositol signaling system",3,0,100,2.07289053813852
+uncalibrated,batch,"Porphyrin and chlorophyll metabolism",10,90,10,-0.987422203443075
+uncalibrated,batch,"Propanoate metabolism",4,0,100,1.87636864754622
+uncalibrated,batch,"Purine metabolism",67,17.910447761194,82.089552238806,1.31499827925984
+uncalibrated,batch,"Pyrimidine metabolism",50,0,100,1.3758498300583
+uncalibrated,batch,"Pyruvate metabolism",21,4.76190476190476,95.2380952380952,1.56755757773862
+uncalibrated,batch,"Riboflavin metabolism",15,20,80,1.75804808617464
+uncalibrated,batch,"SLIME reaction",106,38.6792452830189,61.3207547169811,1.45000037789364
+uncalibrated,batch,"Sphingoglycolipid metabolism",162,37.037037037037,62.962962962963,2.68358381340581
+uncalibrated,batch,"Sphingolipid metabolism",40,25,75,2.89651752940579
+uncalibrated,batch,"Starch and sucrose metabolism",10,0,100,1.45435239680613
+uncalibrated,batch,"Steroid biosynthesis",41,12.1951219512195,87.8048780487805,2.07232725730725
+uncalibrated,batch,"Sulfur metabolism",10,30,70,1.19131856104278
+uncalibrated,batch,"Terpenoid backbone biosynthesis",11,63.6363636363636,36.3636363636364,-0.39203752762293
+uncalibrated,batch,"Thiamine metabolism",11,27.2727272727273,72.7272727272727,1.87554087578209
+uncalibrated,batch,"Transport [c, ce]",31,0,100,2.98065484998269
+uncalibrated,batch,"Transport [c, e]",161,45.3416149068323,52.7950310559006,0.0938097822577807
+uncalibrated,batch,"Transport [c, er]",20,20,75,3.79292070521629
+uncalibrated,batch,"Transport [c, erm]",64,14.0625,84.375,2.24859955596664
+uncalibrated,batch,"Transport [c, g]",8,0,100,1.1786083714543
+uncalibrated,batch,"Transport [c, gm]",6,0,100,1.52994820290441
+uncalibrated,batch,"Transport [c, lp]",32,21.875,78.125,4.46527096072608
+uncalibrated,batch,"Transport [c, m]",85,31.7647058823529,68.2352941176471,0.46570060623568
+uncalibrated,batch,"Transport [c, mm]",13,0,100,4.07203284596963
+uncalibrated,batch,"Transport [c, n]",27,25.9259259259259,74.0740740740741,1.65406646934824
+uncalibrated,batch,"Transport [c, p]",40,2.5,97.5,2.01464793866979
+uncalibrated,batch,"Transport [c, v]",34,11.7647058823529,88.2352941176471,2.07833951199582
+uncalibrated,batch,"Transport [c, vm]",14,35.7142857142857,64.2857142857143,-0.0380542128487409
+uncalibrated,batch,"Transport [ce, erm]",51,13.7254901960784,86.2745098039216,2.61071648769706
+uncalibrated,batch,"Transport [e, ce]",1,0,100,0.469163157947132
+uncalibrated,batch,"Transport [er, g]",32,25,75,2.85840132090713
+uncalibrated,batch,"Transport [erm, er]",4,0,75,4.10909773956167
+uncalibrated,batch,"Transport [erm, gm]",40,0,100,6.15822653082172
+uncalibrated,batch,"Transport [erm, lp]",78,15.3846153846154,84.6153846153846,4.7988558781416
+uncalibrated,batch,"Transport [erm, mm]",30,0,100,1.63176188647911
+uncalibrated,batch,"Transport [erm, n]",8,0,100,8.22190958298379
+uncalibrated,batch,"Transport [erm, vm]",32,0,100,1.67378770273889
+uncalibrated,batch,"Transport [m, mm]",6,0,100,3.14018021383777
+uncalibrated,batch,"Transport [p, m]",5,0,100,0.580691342900896
+uncalibrated,batch,"Transport [vm, ce]",8,0,100,NaN
+uncalibrated,batch,"Transport [vm, gm]",8,0,100,NaN
+uncalibrated,batch,"Transport between c and e",1,100,0,-0.987415020972316
+uncalibrated,batch,"Transport[c, e]",1,0,100,0.32968945703764
+uncalibrated,batch,"Tryptophan metabolism",11,54.5454545454545,45.4545454545455,-0.140044431010213
+uncalibrated,batch,"Tyrosine metabolism",7,0,100,0.469012477337805
+uncalibrated,batch,"Valine, leucine and isoleucine metabolism",18,61.1111111111111,38.8888888888889,-0.361504916178006
+uncalibrated,batch,"Vitamin b6 metabolism",4,0,100,1.13309926831236
+uncalibrated,batch,"tRNA metabolism",20,0,100,1.58934178085124
+calibrated,batch,"Alanine, aspartate and glutamate metabolism",18,66.6666666666667,33.3333333333333,-0.467573516546028
+calibrated,batch,"Alternate carbon metabolism",1,0,100,0.677402619653448
+calibrated,batch,"Amino sugar and nucleotide sugar metabolism",6,16.6666666666667,83.3333333333333,0.0254960000272958
+calibrated,batch,"Arginine and proline metabolism",20,75,25,-0.28591638448561
+calibrated,batch,"Arginine biosynthesis",11,0,100,0.371602730419202
+calibrated,batch,"Ascospore biosynthesis",2,0,100,4.50993001820015
+calibrated,batch,"Beta-alanine metabolism",4,0,100,1.18552452548321
+calibrated,batch,"Biosynthesis of unsaturated fatty acids",41,0,100,6.65771790443392
+calibrated,batch,"Butanoate metabolism",3,0,100,251.184201346726
+calibrated,batch,"Carnitine metabolism",3,66.6666666666667,33.3333333333333,-0.277729974335788
+calibrated,batch,"Cellular response to anaerobic conditions",3,33.3333333333333,66.6666666666667,0.43561179445243
+calibrated,batch,"Citrate cycle (TCA cycle)",20,75,25,-0.761918884052279
+calibrated,batch,"Complex alcohol metabolism",20,35,65,0.198315479416731
+calibrated,batch,"Cysteine and methionine metabolism",23,60.8695652173913,39.1304347826087,-0.0390706016613828
+calibrated,batch,"Dipeptidases",3,33.3333333333333,66.6666666666667,0.402802522466475
+calibrated,batch,"Exchange reaction",154,45.4545454545455,53.8961038961039,0.0556119858843857
+calibrated,batch,"Fatty acid biosynthesis",30,0,100,950.879550933151
+calibrated,batch,"Fatty acid degradation",82,1.21951219512195,98.780487804878,2.01506118232313
+calibrated,batch,"Fatty acid ester pathway",29,34.4827586206897,65.5172413793103,0.880290850103308
+calibrated,batch,"Folate biosynthesis",12,8.33333333333333,91.6666666666667,0.0297417502616116
+calibrated,batch,"Fructose and mannose metabolism",5,80,20,-0.420295732945393
+calibrated,batch,"Galactose metabolism",3,0,100,97176.6997551468
+calibrated,batch,"Glutathione metabolism",11,36.3636363636364,63.6363636363636,0.897718821121451
+calibrated,batch,"Glycerolipid metabolism",336,24.702380952381,75.2976190476191,6.78025645446088
+calibrated,batch,"Glycerophospholipid metabolism",446,64.7982062780269,35.2017937219731,-0.640134962072472
+calibrated,batch,"Glycine, serine and threonine metabolism",24,54.1666666666667,45.8333333333333,-0.0884652301227549
+calibrated,batch,"Glycolysis / gluconeogenesis",24,66.6666666666667,33.3333333333333,-0.429016613753072
+calibrated,batch,"Glyoxylate and dicarboxylate metabolism",7,42.8571428571429,57.1428571428571,0.166595767026421
+calibrated,batch,"Growth",8,0,100,0.0254960001440365
+calibrated,batch,"Histidine metabolism",9,0,100,0.309756100827575
+calibrated,batch,"Inositol phosphate metabolism",182,17.5824175824176,82.4175824175824,0.874121638297086
+calibrated,batch,"Lipoic acid metabolism",4,100,0,-0.653456910444718
+calibrated,batch,"Lysine metabolism",8,100,0,-0.572232701514148
+calibrated,batch,"N-glycan biosynthesis",2,0,100,0.0254960530333711
+calibrated,batch,"Nicotinate and nicotinamide metabolism",13,69.2307692307692,30.7692307692308,-0.537518050214488
+calibrated,batch,"Nitrogen metabolism",2,100,0,-0.484926254206202
+calibrated,batch,"One carbon pool by folate",10,70,30,-0.309905571468419
+calibrated,batch,"Oxidative phosphorylation",12,83.3333333333333,16.6666666666667,-0.558424497924514
+calibrated,batch,"Pantothenate and coa biosynthesis",8,50,50,-0.225666482874271
+calibrated,batch,"Pentose phosphate pathway",14,78.5714285714286,21.4285714285714,-0.649272678357629
+calibrated,batch,"Phenylalanine metabolism",4,100,0,-0.0886407827092895
+calibrated,batch,"Phenylalanine, tyrosine and tryptophan biosynthesis",21,14.2857142857143,85.7142857142857,0.744772940741902
+calibrated,batch,"Phosphatidylinositol signaling system",2,0,100,135.498195764843
+calibrated,batch,"Porphyrin and chlorophyll metabolism",10,90,10,-0.991477075637087
+calibrated,batch,"Propanoate metabolism",4,100,0,-0.628803149557089
+calibrated,batch,"Purine metabolism",67,52.2388059701493,47.7611940298507,-0.0196282918909033
+calibrated,batch,"Pyrimidine metabolism",50,64,36,-0.198552614725573
+calibrated,batch,"Pyruvate metabolism",21,80.9523809523809,19.047619047619,-0.657338972064842
+calibrated,batch,"Riboflavin metabolism",12,25,75,5.00670493534826
+calibrated,batch,"SLIME reaction",114,32.4561403508772,67.5438596491228,2.42926804535557
+calibrated,batch,"Sphingoglycolipid metabolism",148,45.2702702702703,54.7297297297297,0.674140657857559
+calibrated,batch,"Sphingolipid metabolism",38,47.3684210526316,52.6315789473684,0.371898992230059
+calibrated,batch,"Starch and sucrose metabolism",10,70,30,-0.509142790816573
+calibrated,batch,"Steroid biosynthesis",41,0,100,337.210477077074
+calibrated,batch,"Sulfur metabolism",10,80,20,-0.185048604551696
+calibrated,batch,"Terpenoid backbone biosynthesis",13,15.3846153846154,84.6153846153846,0.0255512086891147
+calibrated,batch,"Thiamine metabolism",11,9.09090909090909,90.9090909090909,1.56591778437419
+calibrated,batch,"Transport [c, ce]",31,0,100,0.967515482725973
+calibrated,batch,"Transport [c, e]",156,43.5897435897436,54.4871794871795,0.120261562649601
+calibrated,batch,"Transport [c, er]",20,15,80,0.468709359687827
+calibrated,batch,"Transport [c, erm]",64,14.0625,84.375,5.98131195004985
+calibrated,batch,"Transport [c, g]",8,62.5,37.5,-0.552394179569638
+calibrated,batch,"Transport [c, gm]",6,33.3333333333333,66.6666666666667,7.43717628944214
+calibrated,batch,"Transport [c, lp]",32,40.625,59.375,3.39616562743152
+calibrated,batch,"Transport [c, m]",91,49.4505494505495,50.5494505494505,-0.261927987758181
+calibrated,batch,"Transport [c, mm]",13,76.9230769230769,23.0769230769231,-0.550463341515588
+calibrated,batch,"Transport [c, n]",27,92.5925925925926,7.40740740740741,-0.577103282944579
+calibrated,batch,"Transport [c, p]",40,7.5,92.5,1.61265744465225
+calibrated,batch,"Transport [c, v]",34,14.7058823529412,85.2941176470588,243996.313070482
+calibrated,batch,"Transport [c, vm]",14,28.5714285714286,71.4285714285714,-0.255884437066312
+calibrated,batch,"Transport [ce, erm]",51,13.7254901960784,86.2745098039216,1.19082225572638
+calibrated,batch,"Transport [e, ce]",1,0,100,1.04284280742955
+calibrated,batch,"Transport [er, g]",29,31.0344827586207,68.9655172413793,3.29490781833513
+calibrated,batch,"Transport [erm, er]",4,50,25,-0.0512550688416032
+calibrated,batch,"Transport [erm, gm]",40,0,100,2.88542535662122
+calibrated,batch,"Transport [erm, lp]",78,20.5128205128205,79.4871794871795,6.18319075565667
+calibrated,batch,"Transport [erm, mm]",30,60,40,-0.396864558895876
+calibrated,batch,"Transport [erm, n]",8,100,0,-0.465561832707063
+calibrated,batch,"Transport [erm, vm]",32,0,100,0.964943384851214
+calibrated,batch,"Transport [m, mm]",6,83.3333333333333,16.6666666666667,-0.638842592716148
+calibrated,batch,"Transport [p, m]",5,0,100,0.801213501328408
+calibrated,batch,"Transport [vm, ce]",8,0,100,NaN
+calibrated,batch,"Transport [vm, gm]",8,0,100,NaN
+calibrated,batch,"Transport between c and e",1,100,0,-0.991477069451197
+calibrated,batch,"Transport[c, e]",1,100,0,-0.183697611497038
+calibrated,batch,"Tryptophan metabolism",11,36.3636363636364,63.6363636363636,0.28276483265964
+calibrated,batch,"Tyrosine metabolism",7,0,100,0.7447731050219
+calibrated,batch,"Ubiquinone and other terpenoid-quinone biosynthesis",10,0,100,NaN
+calibrated,batch,"Valine, leucine and isoleucine metabolism",18,22.2222222222222,77.7777777777778,0.513328003764791
+calibrated,batch,"Vitamin b6 metabolism",4,50,50,3.80020913425045
+calibrated,batch,"tRNA metabolism",20,0,100,0.0254960001365803

@@ -1,0 +1,16 @@
+part,model,boundsFrom,test,kind,name,measuredBound,modelValue
+1,uncalibratedRelaxed,batch,batch,pool,er,3.81044350766667,3.81044350766667
+1,uncalibratedRelaxed,batch,batch,pool,lp,1.16272382969444,1.16272382969444
+1,uncalibratedRelaxed,chemostat,batch,pool,er,8.72094553,8.72094553
+2,ecYeastGEMrelaxed,batch,batch,enzyme,YNL280C,0.00103237666666667,0.0010323756338618
+2,ecYeastGEMrelaxed,chemostat,batch,enzyme,YER099C,0.00798919,0.00798919
+2,ecYeastGEMrelaxed,chemostat,batch,enzyme,YHR072W,0.0407895,0.0407894592132025
+2,ecYeastGEMrelaxed,chemostat,batch,enzyme,YKL181W,0.0415113,0.0415113
+2,ecYeastGEMrelaxed,chemostat,batch,enzyme,YPR021C,0.00298962,0.00298962
+2,uncalibratedRelaxed,batch,batch,enzyme,YFR033C,0.000170782333333333,0.000170782333333333
+2,uncalibratedRelaxed,batch,batch,enzyme,YNL280C,0.00103237666666667,0.0010323756338618
+2,uncalibratedRelaxed,chemostat,batch,enzyme,YER099C,0.00798919,0.00798919
+2,uncalibratedRelaxed,chemostat,batch,enzyme,YFR033C,0.00340701,0.00340701
+2,uncalibratedRelaxed,chemostat,batch,enzyme,YHR072W,0.0407895,0.0407894592132024
+2,uncalibratedRelaxed,chemostat,batch,enzyme,YKL181W,0.0415113,0.0415113
+2,uncalibratedRelaxed,chemostat,batch,enzyme,YPR020W,0.0159593,0.0159593

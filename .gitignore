@@ -1,0 +1,31 @@
+# Outputs of RunPOLECAT.m
+polecat_output/
+
+# Lu et al. 2026 proteomics tables: not redistributed (see data/README.md)
+data/protein_database/*
+!data/protein_database/.gitkeep
+
+# Exports written when the build scripts are rerun (not shipped, see models/README.md)
+models/ecYeastGEM_relaxed.yml
+models/ecYeastGEM_relaxed_stage3.yml
+models/ecYeastGEMComp_*.yml
+models/ecYeastGEMComp_*.xlsx
+
+# Sim 2 LP cache
+results/sim02/cache/
+
+# MATLAB
+*.asv
+*.m~
+slprj/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+Rplots.pdf
+
+# OS / editors
+.DS_Store
+Thumbs.db
+*~

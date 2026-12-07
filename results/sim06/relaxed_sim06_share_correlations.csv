@@ -1,0 +1,173 @@
+model,condition,growthMode,measured,nPools,pearson,spearman,shareMismatch
+uncalibratedRelaxed,Glucose_phase,batch,ratio share,6,0.658092150814469,0.657142857142857,0.391928246154979
+uncalibratedRelaxed,Glucose_phase,batch,mass share,6,0.571684071414206,0.657142857142857,0.472593434990804
+calibratedRelaxed,Glucose_phase,batch,ratio share,6,0.961260774459206,0.6,0.163166324477004
+calibratedRelaxed,Glucose_phase,batch,mass share,6,0.937820572167302,0.6,0.243831513312829
+uncalibratedRelaxed,mmol/gDW_carl,batch,ratio share,6,0.813718510237969,0.927633657043917,0.29468475109102
+uncalibratedRelaxed,mmol/gDW_carl,batch,mass share,6,0.724008099180522,0.927633657043917,0.399034882005386
+calibratedRelaxed,mmol/gDW_carl,batch,ratio share,6,0.977992772168694,0.714285714285714,0.122922008310587
+calibratedRelaxed,mmol/gDW_carl,batch,mass share,6,0.973770235557948,0.714285714285714,0.180722181968839
+uncalibratedRelaxed,miu=0.1@NH4@C_limit@C_N_ratio=3,chemostat,ratio share,6,0.751972641194387,0.657142857142857,0.324305407457214
+uncalibratedRelaxed,miu=0.1@NH4@C_limit@C_N_ratio=3,chemostat,mass share,6,0.648675089789836,0.657142857142857,0.402818207694075
+calibratedRelaxed,miu=0.1@NH4@C_limit@C_N_ratio=3,chemostat,ratio share,6,0.751957270978393,0.657142857142857,0.32447941677757
+calibratedRelaxed,miu=0.1@NH4@C_limit@C_N_ratio=3,chemostat,mass share,6,0.648651251875633,0.657142857142857,0.402992217014431
+uncalibratedRelaxed,mmol/gDW_Tyler_D0.1,chemostat,ratio share,6,0.877808067384395,0.657142857142857,0.238902720676467
+uncalibratedRelaxed,mmol/gDW_Tyler_D0.1,chemostat,mass share,6,0.787999495641604,0.771428571428571,0.305609212958313
+calibratedRelaxed,mmol/gDW_Tyler_D0.1,chemostat,ratio share,6,0.877851383210897,0.657142857142857,0.239015119042334
+calibratedRelaxed,mmol/gDW_Tyler_D0.1,chemostat,mass share,6,0.788052855081771,0.771428571428571,0.305721611324181
+uncalibratedRelaxed,Min_ave_aerobic(mmol/gDW),batch,ratio share,6,0.813661162965778,0.657142857142857,0.279156717587056
+uncalibratedRelaxed,Min_ave_aerobic(mmol/gDW),batch,mass share,6,0.666675621194671,0.657142857142857,0.402877362478018
+calibratedRelaxed,Min_ave_aerobic(mmol/gDW),batch,ratio share,6,0.98276062272804,0.6,0.110870087355782
+calibratedRelaxed,Min_ave_aerobic(mmol/gDW),batch,mass share,6,0.9771353813175,0.6,0.156616818807532
+uncalibratedRelaxed,mean_REF_CN4_D=0.1,chemostat,ratio share,6,0.864251872048169,0.771428571428571,0.249114875568268
+uncalibratedRelaxed,mean_REF_CN4_D=0.1,chemostat,mass share,6,0.749801034198087,0.771428571428571,0.330093345714318
+calibratedRelaxed,mean_REF_CN4_D=0.1,chemostat,ratio share,6,0.864297140695433,0.771428571428571,0.249227273934136
+calibratedRelaxed,mean_REF_CN4_D=0.1,chemostat,mass share,6,0.749862849096446,0.771428571428571,0.330205744080186
+uncalibratedRelaxed,mean_CN22_D=0.1,chemostat,ratio share,6,0.774051032164654,0.657142857142857,0.308461569346433
+uncalibratedRelaxed,mean_CN22_D=0.1,chemostat,mass share,6,0.653398150960318,0.771428571428571,0.391815319678645
+calibratedRelaxed,mean_CN22_D=0.1,chemostat,ratio share,6,0.774121627573975,0.657142857142857,0.308573967712301
+calibratedRelaxed,mean_CN22_D=0.1,chemostat,mass share,6,0.653478824531993,0.771428571428571,0.391927718044513
+uncalibratedRelaxed,mean_CN38_D=0.1,chemostat,ratio share,6,0.828143775237098,0.657142857142857,0.275251877085228
+uncalibratedRelaxed,mean_CN38_D=0.1,chemostat,mass share,6,0.719131268267037,0.771428571428571,0.349028697153794
+calibratedRelaxed,mean_CN38_D=0.1,chemostat,ratio share,6,0.828201397388183,0.657142857142857,0.275364275451096
+calibratedRelaxed,mean_CN38_D=0.1,chemostat,mass share,6,0.719200277361261,0.771428571428571,0.349141095519661
+uncalibratedRelaxed,mean_CN75_D=0.1,chemostat,ratio share,6,0.753494853909464,0.657142857142857,0.320268398588482
+uncalibratedRelaxed,mean_CN75_D=0.1,chemostat,mass share,6,0.629873546536634,0.771428571428571,0.40782847608917
+calibratedRelaxed,mean_CN75_D=0.1,chemostat,ratio share,6,0.753569626714604,0.657142857142857,0.32038079695435
+calibratedRelaxed,mean_CN75_D=0.1,chemostat,mass share,6,0.629957569968993,0.771428571428571,0.407940874455038
+uncalibratedRelaxed,D=0.027_M,chemostat,ratio share,6,0.762296041995533,0.657142857142857,0.317002623850271
+uncalibratedRelaxed,D=0.027_M,chemostat,mass share,6,0.715377297779531,0.771428571428571,0.341699667262492
+calibratedRelaxed,D=0.027_M,chemostat,ratio share,6,0.761945402210321,0.657142857142857,0.322337237765804
+calibratedRelaxed,D=0.027_M,chemostat,mass share,6,0.714480830615695,0.771428571428571,0.348621107551513
+uncalibratedRelaxed,D=0.044_M,chemostat,ratio share,6,0.802595169414686,0.657142857142857,0.294519024580726
+uncalibratedRelaxed,D=0.044_M,chemostat,mass share,6,0.757388660849643,0.771428571428571,0.320841598304736
+calibratedRelaxed,D=0.044_M,chemostat,ratio share,6,0.802543148062933,0.869656553478673,0.295145914651966
+calibratedRelaxed,D=0.044_M,chemostat,mass share,6,0.757302530827275,0.869656553478673,0.321468488375976
+uncalibratedRelaxed,D=0.102_M,chemostat,ratio share,6,0.870252572810525,0.771428571428571,0.237670960198201
+uncalibratedRelaxed,D=0.102_M,chemostat,mass share,6,0.817695202549216,0.771428571428571,0.269782378592344
+calibratedRelaxed,D=0.102_M,chemostat,ratio share,6,0.86939034261332,0.869656553478673,0.246284775291407
+calibratedRelaxed,D=0.102_M,chemostat,mass share,6,0.816201264062181,0.869656553478673,0.280864492522669
+uncalibratedRelaxed,D=0.152_M,chemostat,ratio share,6,0.89244943557527,0.771428571428571,0.219531944243393
+uncalibratedRelaxed,D=0.152_M,chemostat,mass share,6,0.835508234002667,0.771428571428571,0.257885866215807
+calibratedRelaxed,D=0.152_M,chemostat,ratio share,6,0.891547280687251,0.771428571428571,0.227233910028224
+calibratedRelaxed,D=0.152_M,chemostat,mass share,6,0.834018375166902,0.771428571428571,0.267748368460087
+uncalibratedRelaxed,D=0.214_M,chemostat,ratio share,6,0.91805734583293,0.771428571428571,0.196808061046465
+uncalibratedRelaxed,D=0.214_M,chemostat,mass share,6,0.863241830616901,0.771428571428571,0.238297181114931
+calibratedRelaxed,D=0.214_M,chemostat,ratio share,6,0.967808174029516,0.657142857142857,0.125594476032839
+calibratedRelaxed,D=0.214_M,chemostat,mass share,6,0.961613046861369,0.657142857142857,0.146236928793129
+uncalibratedRelaxed,D=0.254_M,chemostat,ratio share,6,0.928421177104385,0.657142857142857,0.191522458869302
+uncalibratedRelaxed,D=0.254_M,chemostat,mass share,6,0.870690344866052,0.771428571428571,0.240028249601304
+calibratedRelaxed,D=0.254_M,chemostat,ratio share,6,0.965120018736647,0.828571428571429,0.123463995314734
+calibratedRelaxed,D=0.254_M,chemostat,mass share,6,0.982512010366848,0.714285714285714,0.103132273705211
+uncalibratedRelaxed,D=0.284_M,chemostat,ratio share,6,0.920910809389829,0.657142857142857,0.199600750766891
+uncalibratedRelaxed,D=0.284_M,chemostat,mass share,6,0.856279099232408,0.771428571428571,0.252875790959313
+calibratedRelaxed,D=0.284_M,chemostat,ratio share,6,0.960623787076275,0.6,0.139305619176814
+calibratedRelaxed,D=0.284_M,chemostat,mass share,6,0.988264587804211,0.657142857142857,0.0849163723728043
+uncalibratedRelaxed,D=0.334_M,chemostat,ratio share,6,0.903434550447016,0.657142857142857,0.21572488033126
+uncalibratedRelaxed,D=0.334_M,chemostat,mass share,6,0.830643436658856,0.771428571428571,0.273259727015813
+calibratedRelaxed,D=0.334_M,chemostat,ratio share,6,0.950432004012544,0.6,0.164282621262147
+calibratedRelaxed,D=0.334_M,chemostat,mass share,6,0.988389310667752,0.657142857142857,0.0731603072210547
+uncalibratedRelaxed,D=0.379_M,chemostat,ratio share,6,0.882031114707941,0.657142857142857,0.233851904576872
+uncalibratedRelaxed,D=0.379_M,chemostat,mass share,6,0.799312588619503,0.657142857142857,0.297482785797432
+calibratedRelaxed,D=0.379_M,chemostat,ratio share,6,0.946125770951299,0.6,0.178575567700598
+calibratedRelaxed,D=0.379_M,chemostat,mass share,6,0.989384735734862,0.6,0.0759187316603565
+uncalibratedRelaxed,REF,chemostat,ratio share,6,0.893555010526386,0.771428571428571,0.227293075772068
+uncalibratedRelaxed,REF,chemostat,mass share,6,0.842267092230714,0.714285714285714,0.267728331767593
+calibratedRelaxed,REF,chemostat,ratio share,6,0.893592843546976,0.771428571428571,0.227405474137936
+calibratedRelaxed,REF,chemostat,mass share,6,0.842306490958952,0.714285714285714,0.267840730133461
+uncalibratedRelaxed,EtOH  20g/L,chemostat,ratio share,6,0.933628877565405,0.657142857142857,0.190202356670773
+uncalibratedRelaxed,EtOH  20g/L,chemostat,mass share,6,0.893439076003783,0.714285714285714,0.228974687899328
+calibratedRelaxed,EtOH  20g/L,chemostat,ratio share,6,0.933652677210212,0.657142857142857,0.190314755036641
+calibratedRelaxed,EtOH  20g/L,chemostat,mass share,6,0.89346391548367,0.714285714285714,0.229087086265195
+uncalibratedRelaxed,EtOH  40g/L,chemostat,ratio share,6,0.955220730144242,0.714285714285714,0.161736735909851
+uncalibratedRelaxed,EtOH  40g/L,chemostat,mass share,6,0.91333452775201,0.485714285714286,0.208468633457972
+calibratedRelaxed,EtOH  40g/L,chemostat,ratio share,6,0.955235477580491,0.714285714285714,0.161849134275719
+calibratedRelaxed,EtOH  40g/L,chemostat,mass share,6,0.913354477075239,0.485714285714286,0.20858103182384
+uncalibratedRelaxed,EtOH  60g/L,chemostat,ratio share,6,0.909241446510803,0.657142857142857,0.208991404237602
+uncalibratedRelaxed,EtOH  60g/L,chemostat,mass share,6,0.856062025065038,0.485714285714286,0.257789189196741
+calibratedRelaxed,EtOH  60g/L,chemostat,ratio share,6,0.909281999372305,0.657142857142857,0.20910380260347
+calibratedRelaxed,EtOH  60g/L,chemostat,mass share,6,0.856100757117704,0.485714285714286,0.257901587562609
+uncalibratedRelaxed,Osmo 0.2 M (NaCl),chemostat,ratio share,6,0.895817830196563,0.657142857142857,0.225033875374382
+uncalibratedRelaxed,Osmo 0.2 M (NaCl),chemostat,mass share,6,0.845550252831048,0.771428571428571,0.265226804071873
+calibratedRelaxed,Osmo 0.2 M (NaCl),chemostat,ratio share,6,0.89585559709833,0.657142857142857,0.22514627374025
+calibratedRelaxed,Osmo 0.2 M (NaCl),chemostat,mass share,6,0.845590133358032,0.771428571428571,0.265339202437741
+uncalibratedRelaxed,Osmo 0.4 M (NaCl),chemostat,ratio share,6,0.892970998549018,0.771428571428571,0.227045406374604
+uncalibratedRelaxed,Osmo 0.4 M (NaCl),chemostat,mass share,6,0.836249991647612,0.771428571428571,0.272426618286378
+calibratedRelaxed,Osmo 0.4 M (NaCl),chemostat,ratio share,6,0.893009986802425,0.771428571428571,0.227157804740472
+calibratedRelaxed,Osmo 0.4 M (NaCl),chemostat,mass share,6,0.836291810565695,0.771428571428571,0.272539016652246
+uncalibratedRelaxed,Osmo 0.6 M (NaCl),chemostat,ratio share,6,0.909149366762957,0.771428571428571,0.212967749177136
+uncalibratedRelaxed,Osmo 0.6 M (NaCl),chemostat,mass share,6,0.847497061476542,0.771428571428571,0.264185561924055
+calibratedRelaxed,Osmo 0.6 M (NaCl),chemostat,ratio share,6,0.909182508324836,0.771428571428571,0.213080147543004
+calibratedRelaxed,Osmo 0.6 M (NaCl),chemostat,mass share,6,0.847536499488167,0.771428571428571,0.264297960289922
+uncalibratedRelaxed,Temp 33C,chemostat,ratio share,6,0.877979355826619,0.657142857142857,0.240049173686599
+uncalibratedRelaxed,Temp 33C,chemostat,mass share,6,0.827537930440979,0.714285714285714,0.28029127633399
+calibratedRelaxed,Temp 33C,chemostat,ratio share,6,0.878021226430749,0.657142857142857,0.240161572052466
+calibratedRelaxed,Temp 33C,chemostat,mass share,6,0.827580196065246,0.714285714285714,0.280403674699858
+uncalibratedRelaxed,Temp 36C,chemostat,ratio share,6,0.887801752526996,0.657142857142857,0.231128345583572
+uncalibratedRelaxed,Temp 36C,chemostat,mass share,6,0.835215481179878,0.714285714285714,0.274957666422445
+calibratedRelaxed,Temp 36C,chemostat,ratio share,6,0.887842676841839,0.657142857142857,0.23124074394944
+calibratedRelaxed,Temp 36C,chemostat,mass share,6,0.835256099101618,0.714285714285714,0.275070064788313
+uncalibratedRelaxed,Temp 38C,chemostat,ratio share,6,0.771303494186143,0.657142857142857,0.304425769187758
+uncalibratedRelaxed,Temp 38C,chemostat,mass share,6,0.643403029571388,0.485714285714286,0.405312840050828
+calibratedRelaxed,Temp 38C,chemostat,ratio share,6,0.771379381807537,0.657142857142857,0.304538167553626
+calibratedRelaxed,Temp 38C,chemostat,mass share,6,0.643482680125417,0.485714285714286,0.405425238416696
+uncalibratedRelaxed,miu=0.2@NH4@C_limit@C_N_ratio=3,chemostat,ratio share,6,0.880717691076108,0.657142857142857,0.22336056959406
+uncalibratedRelaxed,miu=0.2@NH4@C_limit@C_N_ratio=3,chemostat,mass share,6,0.734489946245765,0.657142857142857,0.328896967825672
+calibratedRelaxed,miu=0.2@NH4@C_limit@C_N_ratio=3,chemostat,ratio share,6,0.955740187833594,0.542857142857143,0.146424431584527
+calibratedRelaxed,miu=0.2@NH4@C_limit@C_N_ratio=3,chemostat,mass share,6,0.866119064540215,0.542857142857143,0.252106845093405
+uncalibratedRelaxed,Glucose,batch,ratio share,6,0.703228002131481,0.657142857142857,0.351082804550715
+uncalibratedRelaxed,Glucose,batch,mass share,6,0.610663111371359,0.657142857142857,0.436536425845425
+calibratedRelaxed,Glucose,batch,ratio share,6,0.964168689828475,0.6,0.127846746148285
+calibratedRelaxed,Glucose,batch,mass share,6,0.951279098160454,0.6,0.207774504167449
+uncalibratedRelaxed,Chemostats_C_limit_miu=0.20,chemostat,ratio share,6,0.93227871497451,0.771428571428571,0.186739609621888
+uncalibratedRelaxed,Chemostats_C_limit_miu=0.20,chemostat,mass share,6,0.867914274672679,0.771428571428571,0.242002983026912
+calibratedRelaxed,Chemostats_C_limit_miu=0.20,chemostat,ratio share,6,0.971998046544542,0.6,0.116990858598464
+calibratedRelaxed,Chemostats_C_limit_miu=0.20,chemostat,mass share,6,0.953720135913219,0.6,0.152386543311841
+uncalibratedRelaxed,Chemostats_C_limit_miu=0.23,chemostat,ratio share,6,0.936791947451086,0.657142857142857,0.176128244973561
+uncalibratedRelaxed,Chemostats_C_limit_miu=0.23,chemostat,mass share,6,0.873224934124383,0.771428571428571,0.231713420367365
+calibratedRelaxed,Chemostats_C_limit_miu=0.23,chemostat,ratio share,6,0.973329868144834,0.6,0.116704476335327
+calibratedRelaxed,Chemostats_C_limit_miu=0.23,chemostat,mass share,6,0.975281293119324,0.657142857142857,0.119336723858244
+uncalibratedRelaxed,Chemostats_C_limit_miu=0.27,chemostat,ratio share,6,0.944056833147434,0.657142857142857,0.16918349361175
+uncalibratedRelaxed,Chemostats_C_limit_miu=0.27,chemostat,mass share,6,0.880650244183302,0.771428571428571,0.228464749453864
+calibratedRelaxed,Chemostats_C_limit_miu=0.27,chemostat,ratio share,6,0.959184722145091,0.6,0.143829453630318
+calibratedRelaxed,Chemostats_C_limit_miu=0.27,chemostat,mass share,6,0.988962788290143,0.657142857142857,0.0770743958634824
+uncalibratedRelaxed,Chemostats_C_limit_miu=0.3,chemostat,ratio share,6,0.927458312894986,0.657142857142857,0.188259644986078
+uncalibratedRelaxed,Chemostats_C_limit_miu=0.3,chemostat,mass share,6,0.850828982811736,0.771428571428571,0.254098753206329
+calibratedRelaxed,Chemostats_C_limit_miu=0.3,chemostat,ratio share,6,0.955304354199796,0.6,0.154160007635082
+calibratedRelaxed,Chemostats_C_limit_miu=0.3,chemostat,mass share,6,0.987890427604487,0.657142857142857,0.0799315271737706
+uncalibratedRelaxed,Chemostats_C_limit_miu=0.32,chemostat,ratio share,6,0.914463165474594,0.657142857142857,0.203666031204265
+uncalibratedRelaxed,Chemostats_C_limit_miu=0.32,chemostat,mass share,6,0.830951929278023,0.771428571428571,0.272807179483825
+calibratedRelaxed,Chemostats_C_limit_miu=0.32,chemostat,ratio share,6,0.953982737367007,0.6,0.156620454170258
+calibratedRelaxed,Chemostats_C_limit_miu=0.32,chemostat,mass share,6,0.985627991731628,0.657142857142857,0.084148760436518
+uncalibratedRelaxed,Chemostats_C_limit_miu=0.34,chemostat,ratio share,6,0.903089259544727,0.657142857142857,0.214056343800944
+uncalibratedRelaxed,Chemostats_C_limit_miu=0.34,chemostat,mass share,6,0.814406031933312,0.657142857142857,0.285539393890775
+calibratedRelaxed,Chemostats_C_limit_miu=0.34,chemostat,ratio share,6,0.951799835054174,0.6,0.16376942026527
+calibratedRelaxed,Chemostats_C_limit_miu=0.34,chemostat,mass share,6,0.986297166541098,0.6,0.0844023489712612
+uncalibratedRelaxed,sce_FY4_batch_miu=0.255,batch,ratio share,6,0.705224775312453,0.657142857142857,0.340944810038503
+uncalibratedRelaxed,sce_FY4_batch_miu=0.255,batch,mass share,6,0.618409676202021,0.657142857142857,0.425088282586575
+calibratedRelaxed,sce_FY4_batch_miu=0.255,batch,ratio share,6,0.959455599411979,0.6,0.152312600750417
+calibratedRelaxed,sce_FY4_batch_miu=0.255,batch,mass share,6,0.95276024364032,0.6,0.196326360908599
+uncalibratedRelaxed,sce_FY4_C1_miu=0.08,chemostat,ratio share,6,0.766512230462037,0.657142857142857,0.308587037822031
+uncalibratedRelaxed,sce_FY4_C1_miu=0.08,chemostat,mass share,6,0.664257597098171,0.657142857142857,0.386818722325362
+calibratedRelaxed,sce_FY4_C1_miu=0.08,chemostat,ratio share,6,0.766653035781773,0.657142857142857,0.304771079767491
+calibratedRelaxed,sce_FY4_C1_miu=0.08,chemostat,mass share,6,0.665097824712934,0.657142857142857,0.382717252599706
+uncalibratedRelaxed,sce_FY4_C2_miu=0.16,chemostat,ratio share,6,0.779535250384409,0.657142857142857,0.29510661314733
+uncalibratedRelaxed,sce_FY4_C2_miu=0.16,chemostat,mass share,6,0.670639766827653,0.657142857142857,0.381598395747072
+calibratedRelaxed,sce_FY4_C2_miu=0.16,chemostat,ratio share,6,0.79758931826939,0.657142857142857,0.283191049593467
+calibratedRelaxed,sce_FY4_C2_miu=0.16,chemostat,mass share,6,0.693399518777083,0.657142857142857,0.369682832193209
+uncalibratedRelaxed,sce_FY4_C3_miu=0.22,chemostat,ratio share,6,0.778917414426164,0.657142857142857,0.300498263841089
+uncalibratedRelaxed,sce_FY4_C3_miu=0.22,chemostat,mass share,6,0.666976142107008,0.657142857142857,0.390741225867239
+calibratedRelaxed,sce_FY4_C3_miu=0.22,chemostat,ratio share,6,0.912545408873525,0.828571428571429,0.195783307983562
+calibratedRelaxed,sce_FY4_C3_miu=0.22,chemostat,mass share,6,0.848510126821936,0.828571428571429,0.286026270009711
+uncalibratedRelaxed,sce_FY4_C4_miu=0.28,chemostat,ratio share,6,0.76627130246094,0.657142857142857,0.304325398499072
+uncalibratedRelaxed,sce_FY4_C4_miu=0.28,chemostat,mass share,6,0.658003005164328,0.657142857142857,0.393264096980481
+calibratedRelaxed,sce_FY4_C4_miu=0.28,chemostat,ratio share,6,0.949431596972486,0.6,0.145462126735315
+calibratedRelaxed,sce_FY4_C4_miu=0.28,chemostat,mass share,6,0.91338702344832,0.6,0.234400825216724
+uncalibratedRelaxed,sce_CEN.PK_batch_miu=0.391,batch,ratio share,6,0.724087340170135,0.657142857142857,0.328262463429312
+uncalibratedRelaxed,sce_CEN.PK_batch_miu=0.391,batch,mass share,6,0.635685052701181,0.657142857142857,0.411211791639056
+calibratedRelaxed,sce_CEN.PK_batch_miu=0.391,batch,ratio share,6,0.956700127590739,0.6,0.155821300933013
+calibratedRelaxed,sce_CEN.PK_batch_miu=0.391,batch,mass share,6,0.957595993018586,0.6,0.18244986996108
+uncalibratedRelaxed,sce_CEN.PK_glucose + O2,batch,ratio share,6,0.736718436925867,0.657142857142857,0.322366426465339
+uncalibratedRelaxed,sce_CEN.PK_glucose + O2,batch,mass share,6,0.633934451902837,0.657142857142857,0.415236415177461
+calibratedRelaxed,sce_CEN.PK_glucose + O2,batch,ratio share,6,0.963718704497773,0.6,0.143197925955199
+calibratedRelaxed,sce_CEN.PK_glucose + O2,batch,mass share,6,0.957440525609414,0.6,0.186474493499485
